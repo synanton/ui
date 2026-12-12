@@ -367,3 +367,9 @@ The UI is intended to integrate with:
 7.  **Observable AI** --- retrieval, citations, graph context, and
     processing state should be inspectable.
 
+
+## Ontology Workbench
+
+The staged Ontology Workbench is a proposed feature in the existing `apps/web` application, not a separate editor or ontology service. It presents one versioned Ontology Pipeline Project with internally versioned artifacts, immutable project releases, dependency-aware stale-state diagnostics and explicit ontology module bindings. Syntology / Platform remains authoritative for IDs, manifests, validation, authorization and publication; UI is a thin authoring and inspection client.
+
+See the [workbench proposal](docs/architecture/ontology-pipeline-workbench-proposal.md), [project contract alignment](docs/architecture/ontology-workbench-project-contract.md), and [delivery tracker #37](https://github.com/synanton/ui/issues/37). This is design scope, not a claim that the workbench or project-aware APIs are implemented.
