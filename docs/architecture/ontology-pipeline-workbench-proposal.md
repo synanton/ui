@@ -15,7 +15,7 @@ last_reviewed: "2026-12-12"
 
 Synanton should provide a first-class **Ontology Workbench** inside the existing web workbench. It should be a structured environment for building and governing semantic assets, not merely a class/property editor or a graph visualization page.
 
-Use the staged workflow demonstrated by [Ontology Pipeline Studio](https://jesstalisman-ia.github.io/ontology-pipeline/) as a product reference. Adopt its useful progression from vocabulary to metadata, taxonomy, thesaurus, ontology, and knowledge graph, including stage checklists and inspectable RDF outputs. This is a reference for workflow and information architecture only: do not copy its implementation, book text, visual assets, or project data.
+Use [Ontology Pipeline Studio](https://jesstalisman-ia.github.io/ontology-pipeline/) as a concrete reference example to **analyze the interface**, not merely as a list of stages. Review its project overview and project switching, six-stage navigation, stage-specific forms and panels, progressive guidance, contextual checklists, ontology sub-tabs (CBox/TBox/ABox/Check), RDF inspection/export, and the Query/Graph views. Assess which interaction patterns make the pipeline understandable and inspectable, what should be adapted for Synanton's multi-user governed workbench, and what should be deliberately changed (especially persistence, permissions, validation authority, release management and stage gating). Adopt useful patterns, not its implementation: do not copy its book text, visual assets, or sample project data. The Synanton implementation remains one versioned Ontology Pipeline Project package, with internally versioned artifacts.
 
 The Synanton workbench should support these stages:
 
@@ -257,7 +257,7 @@ Given the current v0.4 semantic-audit findings, Ontony outputs must remain exper
 
 ## 9. Delivery sequence
 
-1. **Design alignment:** agree artifact vocabulary, ownership, identifiers, stage dependencies and supported formats with Platform/Syntology.
+1. **Reference interface analysis and design alignment:** analyze the [Ontology Pipeline Studio interface](https://jesstalisman-ia.github.io/ontology-pipeline/) against Synanton's product requirements; document reusable interaction patterns and differences, then agree artifact vocabulary, ownership, identifiers, stage dependencies and supported formats with Platform/Syntology.
 2. **Ontology catalog and project shell:** extend existing UI #33; show projects, ontology IDs, namespaces, draft/release status and capability support.
 3. **Structured editor foundation:** extend #34 with metadata and vocabulary editing, validation feedback, draft concurrency and immutable publication.
 4. **Taxonomy and thesaurus:** add concept-scheme hierarchy and associative/mapping relations with semantic distinction and diagnostics.
