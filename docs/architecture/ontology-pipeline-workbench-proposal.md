@@ -196,7 +196,11 @@ Do not assume every standard or serialization is supported by the current Syntol
 
 ## 6. Project, artifact and release lifecycle
 
-Separate the editable pipeline project from its artifacts and published ontology releases.
+Use **one versioned Ontology Pipeline Project as the canonical packaged unit**. The six stages are parts of one coherent pipeline and must not be split into independently assembled or independently published pipeline products. A project is created, edited, validated, reviewed and released as a whole.
+
+Internal artifacts retain their own stable identities, provenance, revision/version metadata and validation state. Those internal versions support traceability, dependency tracking, diffs and incremental validation; they do not create independent project lifecycles or permit a stage to be detached and published as a separate pipeline. A project release identifies the exact set of artifact revisions included in the package, plus the project-level manifest/digest and validation results.
+
+The project may contain multiple concept schemes, metadata profiles, taxonomies, thesauri, ontology modules and graph contexts, but they remain governed within the same project package. A project-level change creates a new project revision/release; immutable published releases preserve the complete artifact set they contain.
 
 Proposed logical records:
 - PipelineProject: identity, name, domain, purpose, audience, steward, authority and scope.
@@ -284,8 +288,8 @@ Each stage must be backed by API contract tests, accessible structured alternati
 ## 11. Open decisions
 
 1. Which SKOS/SKOS-XL, RDF, OWL and SHACL profiles are supported by the current Syntology compiler and runtime?
-2. Are vocabulary, taxonomy and thesaurus first-class persisted Syntology resources, or compiled layers of one versioned semantic project?
-3. How are project-level drafts related to ontology drafts and immutable ontology releases?
+2. Which internal artifact types need independent revision numbers and digests while remaining members of the single versioned project package?
+3. What is the project-release manifest format, and how does it pin the exact internal artifact revisions, validation results and provenance included in each immutable release?
 4. Which metadata-profile constraints can be represented and validated by the existing schema compiler?
 5. Which constructs survive import/export round trips without loss?
 6. What is the canonical identity and mapping contract for promoting a SKOS concept into an OWL class?
